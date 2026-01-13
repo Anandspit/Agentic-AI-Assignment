@@ -1,0 +1,38 @@
+Single Agent Architecture -1
+Classifier response: [{'type': 'text', 'text': 'password', 'extras': {'signature': 'ErcDCrQDAXLI2nxNtaRoebGgPFzqVpwxXxjqSWzMYebraE0uP+5Gd7Kdy2ZnoWXzdRedWjZftFd5DTq6U2byo5iX4YU+/jCPySAH64vdBApdEUTeADGESpPs7ymwY1zbaiV1xg+8cfE/6PR37iJwgu6JnkoXJ2uoWgB8HQYINW6q7btMZKfAbWq3YlQ/4GVF0qPeUZa5VVkWR7MhB9VU6jhQo1qN7eIv5FTPTEwATLlxmTrbzq2XU1TadSIK+hDzJ/WtvuqTYNeVjSw/OmH5Dkpd3QnjtNEhtH0niJKqk6XmbtP+4g154vmeEz4TkPhc0xs7Aw33zZQUy+JufLdM+RUDC3WGiYHujiMEynfz9pUGcj/fysScEL6UfdjH/hU/Za6bsLEi8x3uG51k1phS4molbEKyqv8YF69YZmaedr9/TtGVZGvYD1ipEdjp1EafSiu/u5VpdflVBZJREwVwzUauYJjtV3rXjKJRaJzBkuQdG4GdWwmcM+wcvcwTSaYD18kP0oCwQPTYkrVLecy5i0+VjwEbKmTyyAM8x9fu93DxptPGkA2tzFwNUQKCVPdBz7H1ScgPRrbXXg=='}}]
+Final State: {'ticket': 'I forgot my password', 'category': 'password', 'response': 'To reset your password, visit portal.company.com/reset and follow the instructions.', 'escalate': False, 'steps': ['Received ticket', 'Classified as password', 'Generated response']}
+
+
+Multi Agent Architecture
+
+C:\Users\atiwari32\Desktop\Agentic-AI-Assignment\Agentic-AI-Assignment> python multiAgentArchitecture.py
+C:\Users\atiwari32\AppData\Roaming\Python\Python314\site-packages\langchain_core\_api\deprecation.py:26: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.fields import FieldInfo as FieldInfoV1
+Initialized LLM with model gemini-3-flash-preview
+Multi-agent system compiled
+
+TICKET: I forgot my password
+Response: To reset your password, visit portal.company.com/reset and follow the instructions.
+Escalate: False
+Steps: ['Intake agent received ticket', 'Troubleshoot agent processing', 'Escalation agent decision']
+
+TICKET: VPN is not working
+Response: If VPN is not working, restart the VPN app, check internet, and reinstall if needed.
+Escalate: False
+Steps: ['Intake agent received ticket', 'Troubleshoot agent processing', 'Escalation agent decision']
+
+TICKET: I need Photoshop installed
+Response: Software installation requires manager approval. Submit request via IT portal.
+Escalate: False
+Steps: ['Intake agent received ticket', 'Troubleshoot agent processing', 'Escalation agent decision']
+
+TICKET: I received a phishing email
+Response: Do not click the link. Forward the email to security@company.com immediately.
+Escalate: False
+Steps: ['Intake agent received ticket', 'Troubleshoot agent processing', 'Escalation agent decision']
+
+TICKET: My laptop is overheating
+Response: Unable to resolve. Escalating to IT support.
+Escalate: True
+Steps: ['Intake agent received ticket', 'Troubleshoot agent processing', 'Escalation agent decision']
+PS C:\Users\atiwari32\Desktop\Agentic-AI-Assignment\Agentic-AI-Assignment> 
