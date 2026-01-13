@@ -6,8 +6,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI  # correct import
 load_dotenv()
 
 api_key = os.getenv("GOOGLE_API_KEY")
-if not api_key:
-    os.environ["GOOGLE_API_KEY"] = "AIzaSyDfjOK_ehpRPqcIFVvnwL_fQhOj6j6Axt4"
+
 
 llm = ChatGoogleGenerativeAI(model="gemini-3-flash-preview", temperature=0)
 print("Initialized LLM with model gemini-3-flash-preview")
